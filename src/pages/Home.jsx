@@ -9,7 +9,7 @@ export default function Home() {
 
       <div className="ribbon">
         <h1 className="name">Jonah Willms</h1>
-        <p className="contact">Email: jpwillms@uwaterloo.ca</p>
+        <p className="contact">jpwillms@uwaterloo.ca</p>
         <p>
   <a 
   href="https://www.linkedin.com/in/jonah-willms-9b1365290"
